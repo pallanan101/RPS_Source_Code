@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* --- CUSTOM DARK SCROLLBAR --- */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827; /* gray-900 (matches main background) */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151; /* gray-700 */
+  border-radius: 5px;
+  border: 2px solid #111827; /* Adds a padding effect */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563; /* gray-600 */
+}

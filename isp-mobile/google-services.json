@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "628872371313",
+    "project_id": "rps-isp-mobile",
+    "storage_bucket": "rps-isp-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628872371313:android:e50567cd34cd9dd6d64fd0",
+        "android_client_info": {
+          "package_name": "com.palloza02.ispmobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe_k6tKfTyWWL9ox4HeW6wfAfGWJxtrk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
